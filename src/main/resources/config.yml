@@ -1,0 +1,15 @@
+# AntiBotChat - Config
+# Java 21 / Spigot 1.20+
+# Reload plugin to apply changes.
+
+# Durasi tunggu (menit) untuk player FIRST JOIN sebelum bisa chat.
+first-join-wait-minutes: 5
+
+# Aktifkan rule "harus bergerak setelah join biasa".
+require-move-on-join: true
+
+# Kirim pesan notifikasi saat status "boleh chat" aktif karena player sudah bergerak.
+notify-on-move-unlock: true
+
+# Permission untuk bypass.
+bypass-permission: "antibot.bypass"

@@ -1,0 +1,10 @@
+name: AntiBotChat
+main: dev.kalwi.antibotchat.AntiBotChatPlugin
+version: 1.0.0
+api-version: '1.20'
+author: Kalwi Projects
+description: Limit chat for first join (wait X minutes) and normal join (must move) with MiniMessage support.
+permissions:
+  antibot.bypass:
+    description: Bypass AntiBotChat restrictions.
+    default: op

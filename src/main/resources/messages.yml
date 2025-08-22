@@ -1,0 +1,7 @@
+prefix: ""
+
+no-chat-first-join: "<prefix><red>Kamu baru pertama kali join.</red> <yellow>Tunggu <white><time></white> lagi</yellow> untuk bisa chat."
+no-chat-must-move: "<prefix><red>Kamu belum bergerak.</red> <yellow>Bergeraklah sedikit untuk mengaktifkan chat.</yellow>"
+moved-now-allowed: "<prefix><green>Terima kasih! Kamu sudah bergerak, chat sekarang diaktifkan.</green>"
+
+# Pesan saat reload/config error (opsional untuk masa depan)
